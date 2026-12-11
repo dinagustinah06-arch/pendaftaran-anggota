@@ -27,7 +27,7 @@ Membantu panitia organisasi mahasiswa mengelola pendaftaran anggota baru secara 
 - `script.js`: validasi dan interaktivitas
 
 ## Demo
-https://USERNAME.github.io/pendaftaran-anggota/
+https://DinaGustinah.github.io/pendaftaran-anggota/
 
 ## Pembuat
-Nama: (isi nama kamu) · NIM: (isi NIM kamu)
+Nama: Dina Gustinah · NIM: 241091700218
