@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pendaftaran anggota baru Komunitas Mahasiswa Kreatif">
+  <title>Pendaftaran Anggota | Komunitas Mahasiswa Kreatif</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav-wrap">
+      <a href="#beranda" class="logo">KMK</a>
+      <nav>
+        <ul class="menu">
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#kegiatan">Kegiatan</a></li>
+          <li><a href="#tujuan">Tujuan</a></li>
+          <li><a href="#daftar">Daftar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <div class="container">
+        <h1>Komunitas Mahasiswa Kreatif</h1>
+        <p>Wadah bagi mahasiswa untuk berkembang, berkarya, dan membangun relasi.</p>
+        <a href="#daftar" class="btn">Daftar Sekarang</a>
+      </div>
+    </section>
+
+    <section id="profil" class="section">
+      <div class="container">
+        <h2>Profil Organisasi</h2>
+        <p>Komunitas Mahasiswa Kreatif (KMK) adalah organisasi kemahasiswaan yang berdiri sejak 2015. Kami mewadahi mahasiswa dari berbagai program studi untuk belajar bersama, berbagi pengalaman, dan menghasilkan karya yang bermanfaat.</p>
+      </div>
+    </section>
+
+    <section id="kegiatan" class="section alt">
+      <div class="container">
+        <h2>Informasi Kegiatan</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Workshop Bulanan</h3>
+            <p>Pelatihan keterampilan seperti desain, public speaking, dan pemrograman.</p>
+          </article>
+          <article class="card">
+            <h3>Seminar Nasional</h3>
+            <p>Seminar tahunan dengan pembicara dari kalangan akademisi dan praktisi.</p>
+          </article>
+          <article class="card">
+            <h3>Bakti Sosial</h3>
+            <p>Kegiatan pengabdian masyarakat yang dilakukan setiap semester.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tujuan" class="section">
+      <div class="container">
+        <h2>Tujuan Organisasi</h2>
+        <ul class="tujuan">
+          <li>Mengembangkan potensi dan soft skill mahasiswa.</li>
+          <li>Membangun jaringan antarmahasiswa lintas program studi.</li>
+          <li>Menyelenggarakan kegiatan yang bermanfaat bagi kampus dan masyarakat.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="daftar" class="section alt">
+      <div class="container">
+        <h2>Formulir Pendaftaran Anggota</h2>
+
+        <div id="notifikasi" class="notif" role="alert" hidden></div>
+
+        <form id="formDaftar" novalidate>
+          <div class="field">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap">
+            <small class="error" id="err-nama"></small>
+          </div>
+
+          <div class="field">
+            <label for="nim">NIM</label>
+            <input type="text" id="nim" name="nim" inputmode="numeric" placeholder="Contoh: 2410123456">
+            <small class="error" id="err-nim"></small>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="nama@email.com">
+            <small class="error" id="err-email"></small>
+          </div>
+
+          <div class="field">
+            <label for="prodi">Program Studi</label>
+            <select id="prodi" name="prodi">
+              <option value="">-- Pilih program studi --</option>
+              <option>Teknik Informatika</option>
+              <option>Sistem Informasi</option>
+              <option>Psikologi</option>
+              <option>Manajemen</option>
+              <option>Desain Komunikasi Visual</option>
+              <option>Lainnya</option>
+            </select>
+            <small class="error" id="err-prodi"></small>
+          </div>
+
+          <div class="field">
+            <label for="alasan">Alasan Bergabung</label>
+            <textarea id="alasan" name="alasan" rows="4" placeholder="Ceritakan alasan kamu ingin bergabung"></textarea>
+            <small class="error" id="err-alasan"></small>
+          </div>
+
+          <button type="submit" class="btn" id="btnDaftar">Daftar Sekarang</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Komunitas Mahasiswa Kreatif. Hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
